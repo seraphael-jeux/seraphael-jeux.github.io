@@ -26,6 +26,20 @@ h2 { font-size: 26px; margin: 46px 0 14px; border-bottom: 1px solid #f2c75a44; p
 .btn { display: inline-block; padding: 14px 26px; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 18px; }
 .btn.principal { background: var(--or); color: #241a05; }
 .btn.secondaire { border: 2px solid var(--or); color: var(--or); }
+.grille-heros { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 14px; }
+.heros { display: flex; gap: 14px; align-items: center; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-left: 4px solid var(--c, #888); border-radius: 12px; padding: 12px 16px 12px 8px; }
+.heros.feu { --c: #ff7326; } .heros.eau { --c: #4d9eff; } .heros.terre { --c: #b88c4d; } .heros.foudre { --c: #ffe040; }
+.heros img { width: 92px; height: auto; flex: none; }
+.heros h3 { margin: 0 0 6px; font-family: "Cinzel", serif; color: var(--c); }
+.heros p { margin: 6px 0 0; }
+.etiquettes span { display: inline-block; font-size: 13px; padding: 2px 8px; margin: 0 4px 4px 0; border-radius: 10px; background: rgba(255,255,255,0.08); }
+.etiquettes .el { background: var(--c); color: #1a1205; font-weight: 700; }
+.etiquettes .diff { color: var(--or); background: none; letter-spacing: 2px; }
+.heros .sorts { font-size: 13px; opacity: 0.75; }
+.modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.mode { background: rgba(255,255,255,0.04); border: 1px solid rgba(243,200,92,0.35); border-radius: 14px; padding: 16px 20px; }
+.mode h3 { margin: 0 0 8px; font-family: "Cinzel", serif; color: var(--or); }
+.mode ul { margin: 8px 0; padding-left: 20px; }
 .avis { background: rgba(255,255,255,0.04); border: 1px solid rgba(243,200,92,0.35); border-radius: 14px; padding: 18px 22px; }
 .avis .btn { margin: 6px 0 4px; border: none; cursor: pointer; font-family: inherit; }
 .avis-flottant { position: fixed; right: 22px; bottom: 22px; z-index: 50; background: var(--or); color: #241a05; border: none; border-radius: 30px; padding: 14px 22px; font-family: inherit; font-weight: 700; font-size: 18px; cursor: pointer; box-shadow: 0 6px 24px rgba(0,0,0,0.5); }
@@ -80,6 +94,92 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 		<div class="carte terre"><h3>Terre</h3>Brise la foudre. Lente, solide, implacable.</div>
 		<div class="carte foudre"><h3>Foudre</h3>Frappe l'eau. Rapide, en chaîne, paralysante.</div>
 		<div class="carte eau"><h3>Eau</h3>Éteint le feu. Elle ralentit, attire, emporte.</div>
+	</div>
+
+	<h2>Les héros</h2>
+	<p>Huit héros, deux par élément. Choisissez-en deux : c'est la paire qui fait la force. Les étoiles indiquent la difficulté de prise en main.</p>
+	<div class="grille-heros">
+		<div class="heros feu">
+			<img src="heros/mage_feu.png" alt="Mage feu" loading="lazy">
+			<div>
+				<h3>Mage feu</h3>
+				<div class="etiquettes"><span class="el">Feu</span><span>Distance</span><span>Dégâts</span><span class="diff" title="Difficulté">★☆☆</span></div>
+				<p>Frapper fort, et de loin. La plus grande portée du jeu : il brûle l'ennemi avant qu'il n'approche.</p>
+				<p class="sorts">Explosion · Enflammer · Trait de feu · Brasier intérieur</p>
+			</div>
+		</div>
+		<div class="heros feu">
+			<img src="heros/protecteur.png" alt="Protecteur" loading="lazy">
+			<div>
+				<h3>Protecteur</h3>
+				<div class="etiquettes"><span class="el">Feu</span><span>Corps à corps</span><span>Tank</span><span class="diff" title="Difficulté">★★☆</span></div>
+				<p>Couvrir son allié. Il dresse des barrières, affaiblit les ennemis autour de lui et bondit dans la mêlée.</p>
+				<p class="sorts">Barrière ardente · Aura étouffante · Saut des flammes · Souffle de braise</p>
+			</div>
+		</div>
+		<div class="heros eau">
+			<img src="heros/jouvence.png" alt="Jouvence" loading="lazy">
+			<div>
+				<h3>Jouvence</h3>
+				<div class="etiquettes"><span class="el">Eau</span><span>Distance</span><span>Soigneur</span><span class="diff" title="Difficulté">★★☆</span></div>
+				<p>Garder la paire en vie. Elle soigne, purifie les malus et redonne de l'Énergie à son allié.</p>
+				<p class="sorts">Vague de soin · Purification · Déferlante · Source d'énergie</p>
+			</div>
+		</div>
+		<div class="heros eau">
+			<img src="heros/bagarreur.png" alt="Bagarreur" loading="lazy">
+			<div>
+				<h3>Bagarreur</h3>
+				<div class="etiquettes"><span class="el">Eau</span><span>Corps à corps</span><span>Dégâts</span><span class="diff" title="Difficulté">★☆☆</span></div>
+				<p>Aller au contact et y rester. Robuste, il se soigne en frappant : idéal pour débuter.</p>
+				<p class="sorts">Marée dévorante · Reflux · Harpon des abysses · Écume blindée</p>
+			</div>
+		</div>
+		<div class="heros terre">
+			<img src="heros/bouclier.png" alt="Bouclier" loading="lazy">
+			<div>
+				<h3>Bouclier</h3>
+				<div class="etiquettes"><span class="el">Terre</span><span>Corps à corps</span><span>Tank</span><span class="diff" title="Difficulté">★★☆</span></div>
+				<p>Prendre les coups à la place des autres. Il encaisse, provoque et ramène les ennemis vers lui.</p>
+				<p class="sorts">Peau de pierre · Provocation · Grappin de roc · Vol de Pas</p>
+			</div>
+		</div>
+		<div class="heros terre">
+			<img src="heros/sniper.png" alt="Sniper" loading="lazy">
+			<div>
+				<h3>Sniper</h3>
+				<div class="etiquettes"><span class="el">Terre</span><span>Distance</span><span>Dégâts</span><span class="diff" title="Difficulté">★★☆</span></div>
+				<p>Tenir l'ennemi à distance. Tirs à très longue portée, et de quoi repousser ceux qui s'approchent.</p>
+				<p class="sorts">Tir alourdissant · Tir du sniper · Onde de rejet · Œil de faucon</p>
+			</div>
+		</div>
+		<div class="heros foudre">
+			<img src="heros/enchaine.png" alt="Enchaîne" loading="lazy">
+			<div>
+				<h3>Enchaîne</h3>
+				<div class="etiquettes"><span class="el">Foudre</span><span>Distance</span><span>Contrôle</span><span class="diff" title="Difficulté">★★★</span></div>
+				<p>Décider où se bat l'ennemi. Il relie, ralentit et déplace ses adversaires comme des pions.</p>
+				<p class="sorts">Chaîne d'orage · Choc paralysant · Lien vital · Attraction foudroyante</p>
+			</div>
+		</div>
+		<div class="heros foudre">
+			<img src="heros/assassin.png" alt="Assassin" loading="lazy">
+			<div>
+				<h3>Assassin</h3>
+				<div class="etiquettes"><span class="el">Foudre</span><span>Corps à corps</span><span>Dégâts</span><span class="diff" title="Difficulté">★★★</span></div>
+				<p>Plonger sur une cible et l'achever. Très rapide, ses dégâts montent à chaque coup ; il pose aussi des runes piégées.</p>
+				<p class="sorts">Frappe crescendo · Décharge vitale · Éclair de vitesse · Rune piégée</p>
+			</div>
+		</div>
+	</div>
+
+	<h2>Modes de jeu</h2>
+	<div class="modes">
+		<div class="mode"><h3>Aventure</h3><p>L'histoire de Seraphael : trois chapitres, des choix qui comptent, deux fins. Votre paire progresse, s'équipe et forge son destin.</p></div>
+		<div class="mode"><h3>Combat libre (2 contre 2)</h3><p>Le terrain d'essai pour découvrir les sorts de chaque héros, sans risque :</p>
+			<ul><li><strong>Contre l'ordinateur</strong> : composez votre équipe, l'ordinateur choisit la sienne.</li>
+			<li><strong>À deux joueurs</strong> sur le même PC : chacun son équipe, chacun son tour.</li></ul>
+			<p class="petit">Le même héros peut être pris plusieurs fois.</p></div>
 	</div>
 
 	<h2>En images</h2>
@@ -165,7 +265,11 @@ function envoyerAvis(ev) {
 	};
 	fetch(AVIS, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(donnees) })
 		.then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
-		.then(function () {
+		.then(function (rep) {
+			if (String(rep.success) !== "true") {      // ex. formulaire pas encore activé : on montre la réponse du service
+				err.textContent = "Réponse du service : " + (rep.message || JSON.stringify(rep));
+				return;
+			}
 			document.getElementById("avis-champs").hidden = true;
 			document.getElementById("avis-merci").hidden = false;
 		})
