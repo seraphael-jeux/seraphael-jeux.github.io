@@ -219,14 +219,15 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 <div class="fond-avis" id="fenetre-avis" onclick="if (event.target === this) fermerAvis()">
 	<form class="fenetre-avis" id="form-avis" onsubmit="envoyerAvis(event)">
 		<button class="fermer" type="button" onclick="fermerAvis()" aria-label="Fermer">×</button>
-		<h3>Votre avis sur Seraphael</h3>
+		<h3 id="avis-titre">Votre avis sur Seraphael</h3>
 		<div id="avis-champs">
-			<label>Votre note</label>
-			<div class="etoiles" id="etoiles"></div>
+			<div id="bloc-note"><label>Votre note</label>
+			<div class="etoiles" id="etoiles"></div></div>
 			<label for="avis-texte">Votre message</label>
 			<textarea id="avis-texte" rows="6" required placeholder="Ce que vous avez aimé, ce que vous amélioreriez, un bug rencontré…"></textarea>
 			<label for="avis-pseudo">Pseudo (facultatif)</label>
 			<input id="avis-pseudo" type="text" maxlength="40">
+			<p class="petit" id="avis-contexte" hidden></p>
 			<input type="text" id="avis-piege" tabindex="-1" autocomplete="off" class="piege">
 			<button class="btn principal" type="submit" id="avis-envoyer">Envoyer</button>
 			<p class="petit" id="avis-erreur"></p>
@@ -237,7 +238,26 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 <footer>Seraphael - jeu en développement, version de test. Merci de jouer !</footer>
 <script>
 var AVIS = "https://formsubmit.co/ajax/" + ["chrislopesfortes", "gmail.com"].join("@");   // à remplacer par l'alias de FormSubmit
-var note = 0;
+var note = 0, typeAvis = "avis", contexte = "", erreurs = "";
+(function () {   // ouvert depuis le jeu : ?avis=1 ou ?bug=1, avec l'endroit où en est le joueur
+	var q = new URLSearchParams(location.search);
+	if (!q.has("avis") && !q.has("bug")) return;
+	typeAvis = q.has("bug") ? "bug" : "avis";
+	contexte = q.get("ctx") || ""; erreurs = q.get("err") || "";
+	window.addEventListener("DOMContentLoaded", function () {
+		if (typeAvis === "bug") {
+			document.getElementById("avis-titre").textContent = "Signaler un bug";
+			document.getElementById("bloc-note").hidden = true;
+			document.getElementById("avis-texte").placeholder = "Que s'est-il passé ? Que faisiez-vous juste avant ?";
+		}
+		if (contexte) {
+			var c = document.getElementById("avis-contexte");
+			c.textContent = "Joint automatiquement : " + contexte + (erreurs ? " · + les dernières erreurs du jeu" : "");
+			c.hidden = false;
+		}
+		ouvrirAvis();
+	});
+})();
 (function () {
 	var e = document.getElementById("etoiles");
 	for (var i = 1; i <= 5; i++) {
@@ -256,7 +276,10 @@ function envoyerAvis(ev) {
 	var bouton = document.getElementById("avis-envoyer"), err = document.getElementById("avis-erreur");
 	bouton.disabled = true; bouton.textContent = "Envoi…"; err.textContent = "";
 	var donnees = {
-		_subject: "Avis sur Seraphael" + (note ? " (" + note + "/5)" : ""),
+		_subject: (typeAvis === "bug" ? "Bug sur Seraphael" : "Avis sur Seraphael" + (note ? " (" + note + "/5)" : "")),
+		Type: typeAvis === "bug" ? "Bug" : "Avis",
+		Contexte: contexte || "depuis le site",
+		Erreurs: erreurs || "aucune",
 		_template: "table",
 		Note: note ? note + " / 5" : "non donnée",
 		Message: document.getElementById("avis-texte").value,
