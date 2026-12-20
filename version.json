@@ -1,11 +1,11 @@
 {
-    "version":  "0.5.0",
+    "version":  "0.4.1",
     "date":  "2026-12-21",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.5.0/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.5.0/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.5.0/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.1/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.1/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.1/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
                   "Chapitre 4 : Ardence et la route des ombres, la vérité sur Seraphael.",
@@ -19,7 +19,7 @@
               ],
     "historique":  [
                        {
-                           "version":  "0.5.0",
+                           "version":  "0.4.1",
                            "notes":  [
                                          "Chapitre 4 : Ardence et la route des ombres, la vérité sur Seraphael.",
                                          "Nouveau journal des quêtes (touche J), classé par catégories, avec la quête suivie affichée en jeu.",
