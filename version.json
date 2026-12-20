@@ -1,16 +1,22 @@
 {
-    "version":  "0.3.7",
+    "version":  "0.3.8",
     "date":  "2026-12-20",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.7/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.7/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.7/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.8/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.8/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.8/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Nouveau : Orsin, maître des savoirs, à Concorde (quête répétable pour remettre à zéro les sorts d\u0027un champion) ; le temple est désormais présent dès l\u0027arrivée, puis en ruines après l\u0027attaque"
+                  "Nouveau livre des quêtes (pages par catégorie, étapes détaillées, page des quêtes terminées), quête suivie affichée en jeu, passage direct au chapitre 3, montée de niveau mieux répartie à Concorde"
               ],
     "historique":  [
+                       {
+                           "version":  "0.3.8",
+                           "notes":  [
+                                         "Nouveau livre des quêtes (pages par catégorie, étapes détaillées, page des quêtes terminées), quête suivie affichée en jeu, passage direct au chapitre 3, montée de niveau mieux répartie à Concorde"
+                                     ]
+                       },
                        {
                            "version":  "0.3.7",
                            "notes":  [
