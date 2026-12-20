@@ -1,16 +1,22 @@
 {
-    "version":  "0.3.5",
+    "version":  "0.3.6",
     "date":  "2026-12-20",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.5/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.5/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.5/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.6/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.6/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.6/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Monstres redessinés : l\u0027élément de chaque créature se voit d\u0027un coup d\u0027œil, boss uniques"
+                  "Journal des quêtes rangé par catégorie et en couleur (§ principale, feu rouge, foudre jaune, eau bleu, terre vert, Concorde sable), nouvelles quêtes de confiance des versants"
               ],
     "historique":  [
+                       {
+                           "version":  "0.3.6",
+                           "notes":  [
+                                         "Journal des quêtes rangé par catégorie et en couleur (§ principale, feu rouge, foudre jaune, eau bleu, terre vert, Concorde sable), nouvelles quêtes de confiance des versants"
+                                     ]
+                       },
                        {
                            "version":  "0.3.5",
                            "notes":  [
