@@ -1,0 +1,29 @@
+{
+    "version":  "0.3.0",
+    "date":  "2026-12-20",
+    "moteur":  "4.7.2",
+    "lanceur":  "1.0.0",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.0/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.0/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.0/Seraphael-Lanceur.zip",
+    "redirect":  "",
+    "notes":  [
+                  "Première version téléchargeable.",
+                  "Chapitre 3 : les terres de l\u0027eau et de la terre (niveaux 15 à 25), deux fins selon vos choix.",
+                  "Icônes d\u0027équipement, rareté, et la liste de tous les équipements dans le journal.",
+                  "Amulettes de Concorde et anneaux de la route, avec leurs sorts.",
+                  "Combats clés et élites du désert plus difficiles."
+              ],
+    "historique":  [
+                       {
+                           "version":  "0.3.0",
+                           "notes":  [
+                                         "Première version téléchargeable.",
+                                         "Chapitre 3 : les terres de l\u0027eau et de la terre (niveaux 15 à 25), deux fins selon vos choix.",
+                                         "Icônes d\u0027équipement, rareté, et la liste de tous les équipements dans le journal.",
+                                         "Amulettes de Concorde et anneaux de la route, avec leurs sorts.",
+                                         "Combats clés et élites du désert plus difficiles."
+                                     ]
+                       }
+                   ]
+}
