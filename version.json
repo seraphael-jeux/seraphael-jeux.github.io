@@ -1,19 +1,28 @@
 {
-    "version":  "0.3.1",
+    "version":  "0.4.0",
     "date":  "2026-12-20",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.1/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.1/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.1/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.0/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.0/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.0/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Nouvelle barre d\u0027icônes, plus compacte",
-                  "Donner son avis ou signaler un bug directement depuis le jeu",
-                  "Écran des commandes (touche H)",
-                  "Indication « Partie sauvegardée »"
+                  "Nouveaux dessins pour tous les personnages non joueurs",
+                  "Décors plus détaillés et animés",
+                  "Sol plus vivant : herbe, fleurs, dunes, pavés, reflets sur l\u0027eau",
+                  "Image plus nette : bords lissés, ombres douces, lumière plus chaude"
               ],
     "historique":  [
+                       {
+                           "version":  "0.4.0",
+                           "notes":  [
+                                         "Nouveaux dessins pour tous les personnages non joueurs",
+                                         "Décors plus détaillés et animés",
+                                         "Sol plus vivant : herbe, fleurs, dunes, pavés, reflets sur l\u0027eau",
+                                         "Image plus nette : bords lissés, ombres douces, lumière plus chaude"
+                                     ]
+                       },
                        {
                            "version":  "0.3.1",
                            "notes":  [
