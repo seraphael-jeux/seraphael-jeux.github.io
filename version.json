@@ -1,16 +1,22 @@
 {
-    "version":  "0.3.8",
+    "version":  "0.4.0",
     "date":  "2026-12-20",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.8/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.8/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.8/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.0/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.0/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.0/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Nouveau livre des quêtes (pages par catégorie, étapes détaillées, page des quêtes terminées), quête suivie affichée en jeu, passage direct au chapitre 3, montée de niveau mieux répartie à Concorde"
+                  "Chapitre 4 : la cité des ombres. Explorez le dédale d\u0027Ardence et la route des ombres, affrontez des paires de champions corrompus et découvrez la vérité sur Seraphael. Aussi : choix achever / épargner contre les créatures errantes, difficulté Difficile plus punitive"
               ],
     "historique":  [
+                       {
+                           "version":  "0.4.0",
+                           "notes":  [
+                                         "Chapitre 4 : la cité des ombres. Explorez le dédale d\u0027Ardence et la route des ombres, affrontez des paires de champions corrompus et découvrez la vérité sur Seraphael. Aussi : choix achever / épargner contre les créatures errantes, difficulté Difficile plus punitive"
+                                     ]
+                       },
                        {
                            "version":  "0.3.8",
                            "notes":  [
