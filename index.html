@@ -26,6 +26,21 @@ h2 { font-size: 26px; margin: 46px 0 14px; border-bottom: 1px solid #f2c75a44; p
 .btn { display: inline-block; padding: 14px 26px; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 18px; }
 .btn.principal { background: var(--or); color: #241a05; }
 .btn.secondaire { border: 2px solid var(--or); color: var(--or); }
+.avis { background: rgba(255,255,255,0.04); border: 1px solid rgba(243,200,92,0.35); border-radius: 14px; padding: 18px 22px; }
+.avis .btn { margin: 6px 0 4px; border: none; cursor: pointer; font-family: inherit; }
+.avis-flottant { position: fixed; right: 22px; bottom: 22px; z-index: 50; background: var(--or); color: #241a05; border: none; border-radius: 30px; padding: 14px 22px; font-family: inherit; font-weight: 700; font-size: 18px; cursor: pointer; box-shadow: 0 6px 24px rgba(0,0,0,0.5); }
+.avis-flottant:hover { filter: brightness(1.12); }
+.fond-avis { position: fixed; inset: 0; z-index: 60; background: rgba(5,6,14,0.75); display: none; align-items: center; justify-content: center; padding: 16px; }
+.fond-avis.ouvert { display: flex; }
+.fenetre-avis { position: relative; width: 100%; max-width: 520px; background: #151729; border: 2px solid var(--or); border-radius: 16px; padding: 24px 26px; display: flex; flex-direction: column; }
+.fenetre-avis h3 { font-family: "Cinzel", serif; color: var(--or); margin: 0 0 12px; font-size: 24px; }
+.fenetre-avis label { display: block; margin: 12px 0 6px; font-weight: 700; }
+.fenetre-avis textarea, .fenetre-avis input[type=text] { width: 100%; box-sizing: border-box; background: #0d0f1c; color: inherit; border: 1px solid rgba(243,200,92,0.4); border-radius: 10px; padding: 10px 12px; font: inherit; }
+.fenetre-avis .btn { margin-top: 16px; border: none; cursor: pointer; font-family: inherit; }
+.fenetre-avis .fermer { position: absolute; top: 8px; right: 12px; background: none; border: none; color: #aaa; font-size: 30px; cursor: pointer; }
+.etoiles button { background: none; border: none; font-size: 34px; cursor: pointer; color: #555; padding: 0 2px; }
+.etoiles button.on { color: var(--or); }
+.piege { position: absolute; left: -9999px; }
 .btn:hover { filter: brightness(1.12); }
 .petit { color: var(--doux); font-size: 14px; }
 .version { font-family: Cinzel, serif; color: var(--or); font-size: 20px; }
@@ -93,9 +108,70 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 		<summary>Le jeu seul, sans lanceur</summary>
 		<p>Téléchargez le zip du jeu, décompressez-le et lancez <strong>Seraphael.exe</strong>. Pour une mise à jour, retéléchargez le zip : vos sauvegardes sont gardées (elles ne sont pas dans le dossier du jeu).</p>
 	</details>
+
+	<h2>Votre avis</h2>
+	<div class="avis">
+		<p>Une idée, un bug, un combat trop dur ou trop facile ? Seraphael se construit avec ses joueurs : chaque avis est lu.</p>
+		<button class="btn principal" type="button" onclick="ouvrirAvis()">Donner mon avis</button>
+	</div>
 </main>
+<button class="avis-flottant" type="button" onclick="ouvrirAvis()">💬 Votre avis</button>
+<div class="fond-avis" id="fenetre-avis" onclick="if (event.target === this) fermerAvis()">
+	<form class="fenetre-avis" id="form-avis" onsubmit="envoyerAvis(event)">
+		<button class="fermer" type="button" onclick="fermerAvis()" aria-label="Fermer">×</button>
+		<h3>Votre avis sur Seraphael</h3>
+		<div id="avis-champs">
+			<label>Votre note</label>
+			<div class="etoiles" id="etoiles"></div>
+			<label for="avis-texte">Votre message</label>
+			<textarea id="avis-texte" rows="6" required placeholder="Ce que vous avez aimé, ce que vous amélioreriez, un bug rencontré…"></textarea>
+			<label for="avis-pseudo">Pseudo (facultatif)</label>
+			<input id="avis-pseudo" type="text" maxlength="40">
+			<input type="text" id="avis-piege" tabindex="-1" autocomplete="off" class="piege">
+			<button class="btn principal" type="submit" id="avis-envoyer">Envoyer</button>
+			<p class="petit" id="avis-erreur"></p>
+		</div>
+		<div id="avis-merci" hidden><p>Merci ! Votre avis a bien été envoyé. 🙏</p><button class="btn secondaire" type="button" onclick="fermerAvis()">Fermer</button></div>
+	</form>
+</div>
 <footer>Seraphael - jeu en développement, version de test. Merci de jouer !</footer>
 <script>
+var AVIS = "https://formsubmit.co/ajax/" + ["chrislopesfortes", "gmail.com"].join("@");   // à remplacer par l'alias de FormSubmit
+var note = 0;
+(function () {
+	var e = document.getElementById("etoiles");
+	for (var i = 1; i <= 5; i++) {
+		var b = document.createElement("button"); b.type = "button"; b.textContent = "★"; b.dataset.n = i;
+		b.onclick = function () { note = +this.dataset.n; majEtoiles(); };
+		e.appendChild(b);
+	}
+})();
+function majEtoiles() { document.querySelectorAll("#etoiles button").forEach(function (b) { b.classList.toggle("on", +b.dataset.n <= note); }); }
+function ouvrirAvis() { document.getElementById("fenetre-avis").classList.add("ouvert"); document.getElementById("avis-texte").focus(); }
+function fermerAvis() { document.getElementById("fenetre-avis").classList.remove("ouvert"); }
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") fermerAvis(); });
+function envoyerAvis(ev) {
+	ev.preventDefault();
+	if (document.getElementById("avis-piege").value) return;          // robot
+	var bouton = document.getElementById("avis-envoyer"), err = document.getElementById("avis-erreur");
+	bouton.disabled = true; bouton.textContent = "Envoi…"; err.textContent = "";
+	var donnees = {
+		_subject: "Avis sur Seraphael" + (note ? " (" + note + "/5)" : ""),
+		_template: "table",
+		Note: note ? note + " / 5" : "non donnée",
+		Message: document.getElementById("avis-texte").value,
+		Pseudo: document.getElementById("avis-pseudo").value || "anonyme",
+		Version: (document.getElementById("version").textContent || "").replace("Version ", "")
+	};
+	fetch(AVIS, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(donnees) })
+		.then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+		.then(function () {
+			document.getElementById("avis-champs").hidden = true;
+			document.getElementById("avis-merci").hidden = false;
+		})
+		.catch(function () { err.textContent = "L'envoi n'a pas marché. Réessayez dans un moment."; })
+		.finally(function () { bouton.disabled = false; bouton.textContent = "Envoyer"; });
+}
 fetch("version.json", {cache: "no-store"}).then(r => r.json()).then(v => {
 	document.getElementById("version").textContent = "Version " + v.version;
 	const box = document.getElementById("notes");
