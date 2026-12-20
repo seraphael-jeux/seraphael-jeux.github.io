@@ -1,16 +1,22 @@
 {
-    "version":  "0.3.4",
+    "version":  "0.3.5",
     "date":  "2026-12-20",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.4/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.4/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.4/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.5/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.5/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.3.5/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Temple élémentaire à Concorde (une fois la ville réparée) : changez la classe de vos champions sans recommencer le jeu"
+                  "Monstres redessinés : l\u0027élément de chaque créature se voit d\u0027un coup d\u0027œil, boss uniques"
               ],
     "historique":  [
+                       {
+                           "version":  "0.3.5",
+                           "notes":  [
+                                         "Monstres redessinés : l\u0027élément de chaque créature se voit d\u0027un coup d\u0027œil, boss uniques"
+                                     ]
+                       },
                        {
                            "version":  "0.3.4",
                            "notes":  [
