@@ -1,23 +1,22 @@
 {
-    "version":  "0.4.1",
+    "version":  "0.4.2",
     "date":  "2026-12-21",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.1/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.1/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.1/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.2/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.2/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.2/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Chapitre 4 : Ardence et la route des ombres, la vérité sur Seraphael.",
-                  "Nouveau journal des quêtes (touche J), classé par catégories, avec la quête suivie affichée en jeu.",
-                  "Orsin, le maître des savoirs de Concorde, permet d\u0027oublier ses améliorations de sorts pour les répartir autrement.",
-                  "Après chaque combat, choisissez d\u0027achever ou d\u0027épargner vos adversaires.",
-                  "Mode Difficile renforcé : les monstres font 25 % de dégâts en plus et avancent d\u0027une case de plus.",
-                  "Les forgerons peuvent transférer les améliorations d\u0027un objet sur un autre (une est perdue au passage) ou les défaire contre de l\u0027or.",
-                  "Les points de sort se répartissent quand vous voulez, avec le bouton « Répartir » du grimoire (S).",
-                  "Correction : un point de sort pouvait se perdre lors d\u0027un changement de classe."
+                  "Histoire revue : textes rendus cohérents d\u0027un chapitre à l\u0027autre, nouveaux indices sur le secret de Noé et Céleste, et une révélation de fin de chapitre 4 réécrite."
               ],
     "historique":  [
+                       {
+                           "version":  "0.4.2",
+                           "notes":  [
+                                         "Histoire revue : textes rendus cohérents d\u0027un chapitre à l\u0027autre, nouveaux indices sur le secret de Noé et Céleste, et une révélation de fin de chapitre 4 réécrite."
+                                     ]
+                       },
                        {
                            "version":  "0.4.1",
                            "notes":  [

@@ -65,6 +65,8 @@ h2 { font-size: 26px; margin: 46px 0 14px; border-bottom: 1px solid #f2c75a44; p
 .carte h3 { margin: 0 0 6px; font-family: Cinzel, serif; color: var(--creme); font-size: 18px; }
 .captures { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
 .captures img { width: 100%; border-radius: 12px; border: 1px solid #ffffff22; }
+.bande { display: flex; justify-content: center; margin-bottom: 14px; }
+.bande video { width: min(360px, 100%); aspect-ratio: 9 / 16; border-radius: 12px; border: 1px solid #ffffff22; background: #0b0e1c; }
 .notes { background: var(--nuit2); border-radius: 14px; padding: 6px 20px 14px; margin-bottom: 12px; }
 .notes h3 { font-family: Cinzel, serif; color: var(--or); margin: 14px 0 4px; }
 .notes ul { margin: 4px 0; padding-left: 20px; }
@@ -188,6 +190,9 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 	</div>
 
 	<h2>En images</h2>
+	<div class="bande">
+		<video src="bande_annonce.mp4" poster="bande_annonce.jpg" controls playsinline preload="none"></video>
+	</div>
 	<div class="captures">
 		<img src="capture_exploration.jpg" alt="Exploration du hameau de Rochecreuse">
 		<img src="capture_combat.jpg" alt="Combat contre le Léviathan de la source">
