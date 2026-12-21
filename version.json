@@ -1,16 +1,22 @@
 {
-    "version":  "0.4.2",
+    "version":  "0.4.3",
     "date":  "2026-12-21",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.2/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.2/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.2/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.3/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.3/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.3/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Histoire revue : textes rendus cohérents d\u0027un chapitre à l\u0027autre, nouveaux indices sur le secret de Noé et Céleste, et une révélation de fin de chapitre 4 réécrite."
+                  "Histoire : la vieille prophétie d\u0027Aldric dévoile son vrai sens, et ses origines."
               ],
     "historique":  [
+                       {
+                           "version":  "0.4.3",
+                           "notes":  [
+                                         "Histoire : la vieille prophétie d\u0027Aldric dévoile son vrai sens, et ses origines."
+                                     ]
+                       },
                        {
                            "version":  "0.4.2",
                            "notes":  [
