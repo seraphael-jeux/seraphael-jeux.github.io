@@ -1,17 +1,30 @@
 {
-    "version":  "0.4.5",
+    "version":  "0.4.6",
     "date":  "2026-12-21",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.5/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.5/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.5/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.6/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.6/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.6/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Nouvelle carte du monde, plus grande et plus lisible : chaque lieu y est dessiné en miniature, avec les régions, leurs niveaux, les quêtes, les services, et dans la brume la montagne, les grandes villes et tous les lieux encore à découvrir.",
-                  "Les donjons d\u0027Ardence et de la route des ombres se renouvellent : une fois terminés, chaque nouvelle entrée offre un autre labyrinthe."
+                  "« Chapitre 4 : chaque donjon rapporte 5 niveaux, on finit le chapitre au niveau 35 face à des adversaires toujours plus forts. »",
+                  "Monde ouvert : dès la sortie du tutoriel, tout le monde élémentaire est accessible. Les zones lointaines ont leur propre niveau, leurs gardiens et leurs secrets ; l\u0027histoire, elle, ne change pas.",
+                  "Nouvelle carte du monde, plus grande et plus lisible : chaque lieu y est dessiné en miniature, avec la montagne et les lieux encore à découvrir.",
+                  "Les donjons d\u0027Ardence et de la route des ombres se renouvellent à chaque entrée.",
+                  "Chapitre 4 : chaque donjon rapporte 5 niveaux, on finit le chapitre au niveau 35 face à des adversaires toujours plus forts."
               ],
     "historique":  [
+                       {
+                           "version":  "0.4.6",
+                           "notes":  [
+                                         "« Chapitre 4 : chaque donjon rapporte 5 niveaux, on finit le chapitre au niveau 35 face à des adversaires toujours plus forts. »",
+                                         "Monde ouvert : dès la sortie du tutoriel, tout le monde élémentaire est accessible. Les zones lointaines ont leur propre niveau, leurs gardiens et leurs secrets ; l\u0027histoire, elle, ne change pas.",
+                                         "Nouvelle carte du monde, plus grande et plus lisible : chaque lieu y est dessiné en miniature, avec la montagne et les lieux encore à découvrir.",
+                                         "Les donjons d\u0027Ardence et de la route des ombres se renouvellent à chaque entrée.",
+                                         "Chapitre 4 : chaque donjon rapporte 5 niveaux, on finit le chapitre au niveau 35 face à des adversaires toujours plus forts."
+                                     ]
+                       },
                        {
                            "version":  "0.4.5",
                            "notes":  [
