@@ -1,16 +1,24 @@
 {
-    "version":  "0.4.4",
+    "version":  "0.4.5",
     "date":  "2026-12-21",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.4/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.4/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.4/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.5/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.5/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.5/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "Les donjons d\u0027Ardence et de la route des ombres se renouvellent : une fois terminés, chaque nouvelle entrée offre un autre labyrinthe, avec or, matériaux et un objet au gardien."
+                  "Nouvelle carte du monde, plus grande et plus lisible : chaque lieu y est dessiné en miniature, avec les régions, leurs niveaux, les quêtes, les services, et dans la brume la montagne, les grandes villes et tous les lieux encore à découvrir.",
+                  "Les donjons d\u0027Ardence et de la route des ombres se renouvellent : une fois terminés, chaque nouvelle entrée offre un autre labyrinthe."
               ],
     "historique":  [
+                       {
+                           "version":  "0.4.5",
+                           "notes":  [
+                                         "Nouvelle carte du monde, plus grande et plus lisible : chaque lieu y est dessiné en miniature, avec les régions, leurs niveaux, les quêtes, les services, et dans la brume la montagne, les grandes villes et tous les lieux encore à découvrir.",
+                                         "Les donjons d\u0027Ardence et de la route des ombres se renouvellent : une fois terminés, chaque nouvelle entrée offre un autre labyrinthe."
+                                     ]
+                       },
                        {
                            "version":  "0.4.4",
                            "notes":  [
