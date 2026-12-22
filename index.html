@@ -36,6 +36,12 @@ h2 { font-size: 26px; margin: 46px 0 14px; border-bottom: 1px solid #f2c75a44; p
 .etiquettes .el { background: var(--c); color: #1a1205; font-weight: 700; }
 .etiquettes .diff { color: var(--or); background: none; letter-spacing: 2px; }
 .heros .sorts { font-size: 13px; opacity: 0.75; }
+.grille-creatures { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.creature { text-align: center; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-bottom: 4px solid var(--c, #a08a6a); border-radius: 12px; padding: 10px 12px 14px; }
+.creature.feu { --c: #ff7326; } .creature.eau { --c: #4d9eff; } .creature.terre { --c: #b88c4d; } .creature.foudre { --c: #ffe040; }
+.creature img { width: 100%; max-width: 180px; height: auto; }
+.creature h3 { margin: 4px 0 4px; font-family: "Cinzel", serif; color: var(--c, #e8d6b0); font-size: 18px; }
+.creature p { margin: 0; font-size: 14px; opacity: 0.85; }
 .modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
 .mode { background: rgba(255,255,255,0.04); border: 1px solid rgba(243,200,92,0.35); border-radius: 14px; padding: 16px 20px; }
 .mode h3 { margin: 0 0 8px; font-family: "Cinzel", serif; color: var(--or); }
@@ -175,6 +181,19 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 		</div>
 	</div>
 
+	<h2>Les créatures</h2>
+	<p>Chaque région a ses créatures, teintes de son élément, et ses chefs. Le bestiaire du jeu les garde en mémoire, avec leur portrait.</p>
+	<div class="grille-creatures">
+		<div class="creature feu"><img src="creatures/cracheur.png" alt="Cracheur" loading="lazy"><h3>Cracheur</h3><p>Crache à distance, de 2 à 4 cases.</p></div>
+		<div class="creature terre"><img src="creatures/brute.png" alt="Brute" loading="lazy"><h3>Brute</h3><p>Lente à abattre, elle frappe fort.</p></div>
+		<div class="creature eau"><img src="creatures/rodeur.png" alt="Rôdeur" loading="lazy"><h3>Rôdeur</h3><p>Fonce au corps à corps.</p></div>
+		<div class="creature foudre"><img src="creatures/guetteur.png" alt="Étincelle" loading="lazy"><h3>Étincelle</h3><p>Fragile, mais explose à sa mort.</p></div>
+		<div class="creature feu"><img src="creatures/hurleur.png" alt="Hurleur" loading="lazy"><h3>Hurleur</h3><p>Soutien : il soigne les autres créatures.</p></div>
+		<div class="creature"><img src="creatures/carapace.png" alt="Carapace de la horde" loading="lazy"><h3>Carapace</h3><p>La horde du désert : un dos de piques, une marque de guerre.</p></div>
+		<div class="creature feu"><img src="creatures/seigneur_braises.png" alt="Seigneur des braises" loading="lazy"><h3>Seigneur des braises</h3><p>Chef : frappe, repousse, et ses braises rebondissent.</p></div>
+		<div class="creature eau"><img src="creatures/leviathan_source.png" alt="Léviathan de la source" loading="lazy"><h3>Léviathan de la source</h3><p>Chef : une vague qui ralentit, et il attire sa proie.</p></div>
+	</div>
+
 	<h2>Modes de jeu</h2>
 	<div class="modes">
 		<div class="mode"><h3>Aventure</h3><p>L'histoire de Seraphael : quatre chapitres, des choix qui comptent, deux voies. Votre paire progresse, s'équipe et forge son destin.</p>
@@ -186,7 +205,7 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 		<div class="mode"><h3>Combat libre (2 contre 2)</h3><p>Le terrain d'essai pour découvrir les sorts de chaque héros, sans risque :</p>
 			<ul><li><strong>Contre l'ordinateur</strong> : composez votre équipe, l'ordinateur choisit la sienne.</li>
 			<li><strong>À deux joueurs</strong> sur le même PC : chacun son équipe, chacun son tour.</li></ul>
-			<p class="petit">Le même héros peut être pris plusieurs fois.</p></div>
+			<p class="petit">Le même héros peut être pris plusieurs fois. Chaque combat se joue dans une région du monde tirée au hasard, sur une carte symétrique.</p></div>
 	</div>
 
 	<h2>En images</h2>
@@ -195,8 +214,8 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 	</div>
 	<div class="captures">
 		<img src="capture_exploration.jpg" alt="Exploration du hameau de Rochecreuse">
-		<img src="capture_combat.jpg" alt="Combat contre le Léviathan de la source">
-		<img src="capture_ardence.jpg" alt="Le dédale d'Ardence, la cité des ombres">
+		<img src="capture_combat.jpg" alt="Combat libre dans une arène du feu">
+		<img src="capture_ardence.jpg" alt="Le marché brûlé, dans le dédale d'Ardence">
 	</div>
 
 	<h2>Nouveautés</h2>

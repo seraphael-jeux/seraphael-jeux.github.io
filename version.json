@@ -1,16 +1,22 @@
 {
-    "version":  "0.4.8",
+    "version":  "0.4.9",
     "date":  "2026-12-22",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.8/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.8/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.8/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.9/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.9/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.9/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "« La horde du désert suit maintenant le niveau de vos héros : ses amulettes se méritent à tout moment de l\u0027aventure. »"
+                  "Combat libre : chaque partie se joue dans une région du monde tirée au hasard (forêt, feu, eau, désert, Concorde…), sur une carte toujours symétrique."
               ],
     "historique":  [
+                       {
+                           "version":  "0.4.9",
+                           "notes":  [
+                                         "Combat libre : chaque partie se joue dans une région du monde tirée au hasard (forêt, feu, eau, désert, Concorde…), sur une carte toujours symétrique."
+                                     ]
+                       },
                        {
                            "version":  "0.4.8",
                            "notes":  [
