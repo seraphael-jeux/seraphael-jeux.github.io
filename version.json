@@ -1,20 +1,34 @@
 {
-    "version":  "0.4.6",
-    "date":  "2026-12-21",
+    "version":  "0.4.7",
+    "date":  "2026-12-22",
     "moteur":  "4.7.2",
     "lanceur":  "1.0.1",
-    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.6/Seraphael.pck",
-    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.6/Seraphael.zip",
-    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.6/Seraphael-Lanceur.zip",
+    "pck":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.7/Seraphael.pck",
+    "zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.7/Seraphael.zip",
+    "lanceur_zip":  "https://github.com/seraphael-jeux/seraphael-jeux.github.io/releases/download/v0.4.7/Seraphael-Lanceur.zip",
     "redirect":  "",
     "notes":  [
-                  "« Chapitre 4 : chaque donjon rapporte 5 niveaux, on finit le chapitre au niveau 35 face à des adversaires toujours plus forts. »",
+                  "Nouveau rendu peint pour tout le jeu : sols, falaises, paysages, décors, héros, personnages et créatures redessinés, avec la lumière et les particules propres à chaque région.",
                   "Monde ouvert : dès la sortie du tutoriel, tout le monde élémentaire est accessible. Les zones lointaines ont leur propre niveau, leurs gardiens et leurs secrets ; l\u0027histoire, elle, ne change pas.",
                   "Nouvelle carte du monde, plus grande et plus lisible : chaque lieu y est dessiné en miniature, avec la montagne et les lieux encore à découvrir.",
                   "Les donjons d\u0027Ardence et de la route des ombres se renouvellent à chaque entrée.",
-                  "Chapitre 4 : chaque donjon rapporte 5 niveaux, on finit le chapitre au niveau 35 face à des adversaires toujours plus forts."
+                  "Chapitre 4 : chaque donjon rapporte 5 niveaux, on finit le chapitre au niveau 35 face à des adversaires toujours plus forts.",
+                  "Hors combat, les créatures affichent leur niveau, en couleur selon l\u0027écart avec vos héros.",
+                  "Le bestiaire montre l\u0027image de chaque créature."
               ],
     "historique":  [
+                       {
+                           "version":  "0.4.7",
+                           "notes":  [
+                                         "Nouveau rendu peint pour tout le jeu : sols, falaises, paysages, décors, héros, personnages et créatures redessinés, avec la lumière et les particules propres à chaque région.",
+                                         "Monde ouvert : dès la sortie du tutoriel, tout le monde élémentaire est accessible. Les zones lointaines ont leur propre niveau, leurs gardiens et leurs secrets ; l\u0027histoire, elle, ne change pas.",
+                                         "Nouvelle carte du monde, plus grande et plus lisible : chaque lieu y est dessiné en miniature, avec la montagne et les lieux encore à découvrir.",
+                                         "Les donjons d\u0027Ardence et de la route des ombres se renouvellent à chaque entrée.",
+                                         "Chapitre 4 : chaque donjon rapporte 5 niveaux, on finit le chapitre au niveau 35 face à des adversaires toujours plus forts.",
+                                         "Hors combat, les créatures affichent leur niveau, en couleur selon l\u0027écart avec vos héros.",
+                                         "Le bestiaire montre l\u0027image de chaque créature."
+                                     ]
+                       },
                        {
                            "version":  "0.4.6",
                            "notes":  [
