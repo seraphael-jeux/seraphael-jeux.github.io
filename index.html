@@ -71,7 +71,11 @@ h2 { font-size: 26px; margin: 46px 0 14px; border-bottom: 1px solid #f2c75a44; p
 .carte h3 { margin: 0 0 6px; font-family: Cinzel, serif; color: var(--creme); font-size: 18px; }
 .captures { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
 .captures img { width: 100%; border-radius: 12px; border: 1px solid #ffffff22; }
-.bande { display: flex; justify-content: center; margin-bottom: 14px; }
+.bande { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; margin-bottom: 14px; }
+.bande figure { margin: 0; text-align: center; width: min(340px, 100%); }
+.bande figure video { width: 100%; }
+.bande figcaption { margin-top: 6px; font-size: 14px; opacity: 0.85; }
+.bande figcaption strong { color: var(--or); }
 .bande video { width: min(360px, 100%); aspect-ratio: 9 / 16; border-radius: 12px; border: 1px solid #ffffff22; background: #0b0e1c; }
 .notes { background: var(--nuit2); border-radius: 14px; padding: 6px 20px 14px; margin-bottom: 12px; }
 .notes h3 { font-family: Cinzel, serif; color: var(--or); margin: 14px 0 4px; }
@@ -209,8 +213,12 @@ footer { text-align: center; color: var(--doux); font-size: 14px; padding: 30px 
 	</div>
 
 	<h2>En images</h2>
+	<p>Le jeu grandit à chaque version : voici où il en est aujourd'hui, et d'où il vient.</p>
 	<div class="bande">
-		<video src="bande_annonce.mp4" poster="bande_annonce.jpg" controls playsinline preload="none"></video>
+		<figure><video src="bande_annonce_peint.mp4" poster="bande_annonce_peint.jpg" controls playsinline preload="none"></video>
+			<figcaption><strong>Version 0.4.9</strong> · le nouveau rendu peint</figcaption></figure>
+		<figure><video src="bande_annonce.mp4" poster="bande_annonce.jpg" controls playsinline preload="none"></video>
+			<figcaption><strong>Version 0.4.1</strong> · la première bande-annonce</figcaption></figure>
 	</div>
 	<div class="captures">
 		<img src="capture_exploration.jpg" alt="Exploration du hameau de Rochecreuse">
